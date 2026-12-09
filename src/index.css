@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #fbf7f7; /* page background */
+  --surface: #ffffff; /* cards, buttons */
+  --border: #eadcdf; /* thin lines */
+  --text: #1f1a1c; /* main text */
+  --muted: #6c6065; /* secondary text */
+  --primary: #e11d48; /* main button colour */
+  --primary-text: #ffffff; /* text on main button */
+  --link: #be123c; /* links, active nav, focus ring */
+  --tint: #ffe4e6; /* soft highlight, hover */
+  --field: #8e7f84; /* input borders */
+
+  --text-sm: 0.875rem; /* 14px */
+  --text-base: 0.9375rem; /* 15px */
+  --text-lg: 1.125rem; /* 18px */
+  --text-xl: 1.5rem; /* 24px */
+  --text-hero: clamp(2rem, 1.3rem + 3vw, 3.25rem); /* 32px to 52px */
+
+  color-scheme: light;
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #0d0c0d;
+      --surface: #161416;
+      --border: #2a2528;
+      --text: #f3eef0;
+      --muted: #a59ca1;
+      --primary: #fb7185;
+      --primary-text: #1a0a0e;
+      --link: #fda4af;
+      --tint: rgba(251, 113, 133, 0.14);
+      --field: #7a6f74;
+      color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #0d0c0d;
+    --surface: #161416;
+    --border: #2a2528;
+    --text: #f3eef0;
+    --muted: #a59ca1;
+    --primary: #fb7185;
+    --primary-text: #1a0a0e;
+    --link: #fda4af;
+    --tint: rgba(251, 113, 133, 0.14);
+    --field: #7a6f74;
+    color-scheme: dark;
+  }
+}
