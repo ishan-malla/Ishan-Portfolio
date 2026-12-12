@@ -11,10 +11,11 @@ const Navbar = () => {
   const links = ["Home", "About", "Projects", "Contact"];
   const active = false;
   return (
-    <nav className="flex justify-center mx-auto ">
+    <nav className="flex justify-center sticky top-0  ">
       <div className="flex  py-0.5 mt-3 px-1.5 border border-gray-300 rounded-full bg-(--surface) ">
         {links.map((link) => (
           <button
+            key={link}
             className={`font-semibold px-4 py-3 rounded-full text-base tracking-tight  ${
               active ? "text-(--link) bg-(--tint)" : "text-zinc-500"
             }`}
